@@ -46,4 +46,4 @@ ZZ 使用ZZ命令时，如果文件已经做过编辑处理，则把内存缓冲
 }
 ### 预编译，并输出在1-1.i中
 
-![](https://img2018.cnblogs.com/blog/1655600/201905/1655600-20190517133743939-1003447086.png)
+![https://github.com/jamesyjj/linux_study.wiki.git](https://img2018.cnblogs.com/blog/1655600/201905/1655600-20190517133743939-1003447086.png)
