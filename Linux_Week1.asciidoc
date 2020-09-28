@@ -1,7 +1,7 @@
 ## 创建路径（mkdir命令）
 mkdir 路径
 
-![](E:\img_github\TJ18V[`9%L[$1UQ_~H23C5J.png)
+![](E:\img_github\1.png)
 
 ## 安装vim
 因为新装的linux系统并不带有vim，所以安装vim
