@@ -24,7 +24,7 @@ mkdir 路径
 
 现在编写第一行代码
 
-![](E:\img_github\E~R5A$K~Y0VOJNW_B8E3M2E.png)
+![如图](E:\img_github\E~R5A$K~Y0VOJNW_B8E3M2E.png)
 
 保存并且退出
 先按esc键，然后输入:wq即可
@@ -46,4 +46,4 @@ ZZ 使用ZZ命令时，如果文件已经做过编辑处理，则把内存缓冲
 }
 ### 预编译，并输出在1-1.i中
 
-![https://github.com/jamesyjj/linux_study.wiki.git](https://img2018.cnblogs.com/blog/1655600/201905/1655600-20190517133743939-1003447086.png)
+![如图](https://img2018.cnblogs.com/blog/1655600/201905/1655600-20190517133743939-1003447086.png)
